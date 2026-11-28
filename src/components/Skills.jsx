@@ -1,18 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Code2, Database, Globe, Cpu, Layout, Layers } from 'lucide-react';
+import { Globe, Cpu } from 'lucide-react';
 
 const skillCategories = [
-  {
-    title: 'Frontend Development',
-    icon: <Layout className="text-primary-blue" size={32} />,
-    skills: ['React', 'Next.js', 'Tailwind CSS', 'TypeScript', 'Framer Motion']
-  },
-  {
-    title: 'Backend Systems',
-    icon: <Database className="text-primary-blue" size={32} />,
-    skills: ['Node.js', 'Python', 'Flask', 'PostgreSQL', 'Redis']
-  },
   {
     title: 'AI & Machine Learning',
     icon: <Cpu className="text-primary-blue" size={32} />,
